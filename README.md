@@ -23,17 +23,19 @@ In 3+ years at Cognizant I secured systems for JPMorgan Chase and T-Mobile: I pe
 
 #### 🛠️ Tools & skills
 
-**Languages:** Python · Java · JavaScript · C++ · SQL
+**Languages:** Python · Go · C++ · SQL · Bash · Java · JavaScript
 
-**AppSec:** Threat modeling (STRIDE) · Secure code review · SAST/DAST · Penetration testing · OWASP Top 10 & API Top 10
+**Application security:** Threat modeling (STRIDE) · Secure code review · Penetration testing · SAST/DAST/SCA · OWASP Top 10 & API Top 10 · Burp Suite · Checkmarx · Fortify
 
-**Cloud & DevSecOps:** AWS · Azure · Terraform · Docker · CI/CD pipeline security
+**Cloud security:** AWS (IAM, GuardDuty, KMS, Lambda, CloudTrail) · Azure · Terraform · Checkov · Docker · CI/CD pipeline security
 
-**Network security:** Wireshark · TCP/IP · Packet analysis · ARP/DNS attack detection · MITRE ATT&CK
+**AI security:** Prompt-injection defense · LLM guardrails · RAG access control · OWASP Top 10 for LLMs · MITRE ATLAS
 
-**Identity:** OAuth 2.0 · OpenID Connect · SAML · SSO · Microsoft Entra ID · Zero Trust
+**Network security:** Wireshark · TCP/IP · Packet analysis · ARP/DNS attack detection · Nmap · Nessus · Qualys
 
-**Tooling:** Burp Suite · Checkmarx · Fortify · Nessus · Qualys · Checkov
+**Identity:** OAuth 2.0 · OpenID Connect · SAML · SSO · MFA · Okta · Microsoft Entra ID · Zero Trust
+
+**Detection & response:** Splunk · Incident response · Vulnerability management · Metasploit · MITRE ATT&CK
 
 ---
 
