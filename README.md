@@ -6,7 +6,6 @@ In 3+ years at Cognizant I secured systems for JPMorgan Chase and T-Mobile: I pe
 
 - 🔐 Previously: Lead Security Engineer at Cognizant (client: JPMorgan Chase); AppSec Engineer (client: T-Mobile)
 - 🎓 Now: Graduate Teaching Assistant for Computer Security at UB, running web security and pentesting labs
-- 🌐 Building: network threat hunting with packet analysis and MITRE ATT&CK
 - 🤖 Exploring: prompt-injection defense, AI threat modeling, OWASP Top 10 for LLMs
 
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/charitha-reddy-896204201)
