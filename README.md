@@ -1,8 +1,8 @@
 ### Hi, I'm Charitha Reddy👋
 
-**Application, Cloud & Network Security Engineer** · M.S. Computer Science (AI/ML track) @ University at Buffalo, SUNY
+**Application, Cloud, AI & Network Security Engineer** · M.S. Computer Science (AI/ML track) @ University at Buffalo, SUNY
 
-I've spent 3+ years in application and cloud security: threat modeling, secure code review, penetration testing, and designing authentication and access controls for cloud-native systems. These days I'm focused on **network threat detection** and **AI security**: finding attacks in network traffic, and how LLM and RAG applications break and how to defend them.
+In 3+ years at Cognizant I secured systems for JPMorgan Chase and T-Mobile: I pentested and code-reviewed 35 web apps and APIs, made OAuth/OIDC the standard across 100+ microservices, and cut over-permissioned cloud roles by 40%. Now I build tools that catch attacks: **prompt-injection defenses** for LLM apps, **automated cloud incident response**, and **network threat detection** from packet captures.
 
 - 🔐 Previously: Lead Security Engineer at Cognizant (client: JPMorgan Chase); AppSec Engineer (client: T-Mobile)
 - 🎓 Now: Graduate Teaching Assistant for Computer Security at UB, running web security and pentesting labs
