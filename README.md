@@ -1,11 +1,12 @@
 ### Hi, I'm Charitha Reddy👋
 
-**Application & Cloud Security Engineer** · M.S. Computer Science (AI/ML track) @ University at Buffalo, SUNY
+**Application, Cloud & Network Security Engineer** · M.S. Computer Science (AI/ML track) @ University at Buffalo, SUNY
 
-I've spent 3+ years in application and cloud security: threat modeling, secure code review, penetration testing, and designing authentication and access controls for cloud-native systems. These days I'm focused on **AI security**: how LLM and RAG applications break, and how to defend them.
+I've spent 3+ years in application and cloud security: threat modeling, secure code review, penetration testing, and designing authentication and access controls for cloud-native systems. These days I'm focused on **network threat detection** and **AI security**: finding attacks in network traffic, and how LLM and RAG applications break and how to defend them.
 
 - 🔐 Previously: Lead Security Engineer at Cognizant (client: JPMorgan Chase); AppSec Engineer (client: T-Mobile)
 - 🎓 Now: Graduate Teaching Assistant for Computer Security at UB, running web security and pentesting labs
+- 🌐 Building: network threat hunting with packet analysis and MITRE ATT&CK
 - 🤖 Exploring: prompt-injection defense, AI threat modeling, OWASP Top 10 for LLMs
 
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/charitha-reddy-896204201)
@@ -13,6 +14,7 @@ I've spent 3+ years in application and cloud security: threat modeling, secure c
 ---
 #### 🚀 Projects
 
+- 🌐 [pcap-threat-hunter](https://github.com/charithareddymr/pcap-threat-hunter): finds port scans, ARP spoofing, DNS tunneling, C2 beaconing, SYN floods and cleartext passwords in Wireshark captures, mapped to MITRE ATT&CK; pure Python with a from-scratch packet decoder, 22 tests
 - 🤖 [Secure RAG Chatbot](https://github.com/charithareddymr/secure-rag-chatbot): LLM chatbot with role-based access control and layered prompt-injection defenses, 40 automated attack tests
 - 🔑 [JWT Auditor](https://github.com/charithareddymr/jwt-auditor): a JWT/OAuth security tester that checks for alg:none, weak secrets, algorithm confusion, missing expiry and unverified signatures, with a vulnerable demo API and CI
 - ☁️ [AWS Threat Containment](https://github.com/charithareddymr/aws-threat-containment): automated GuardDuty incident response (EC2 isolation, key deactivation, forensic snapshots) with Terraform and CI security scanning
@@ -27,6 +29,8 @@ I've spent 3+ years in application and cloud security: threat modeling, secure c
 **AppSec:** Threat modeling (STRIDE) · Secure code review · SAST/DAST · Penetration testing · OWASP Top 10 & API Top 10
 
 **Cloud & DevSecOps:** AWS · Azure · Terraform · Docker · CI/CD pipeline security
+
+**Network security:** Wireshark · TCP/IP · Packet analysis · ARP/DNS attack detection · MITRE ATT&CK
 
 **Identity:** OAuth 2.0 · OpenID Connect · SAML · SSO · Microsoft Entra ID · Zero Trust
 
