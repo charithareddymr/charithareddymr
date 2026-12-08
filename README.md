@@ -8,6 +8,7 @@ In 3+ years at Cognizant I secured systems for JPMorgan Chase and T-Mobile: I pe
 - 🎓 Now: Graduate Teaching Assistant for Computer Security at UB, running web security and pentesting labs
 - 🤖 Exploring: prompt-injection defense, AI threat modeling, OWASP Top 10 for LLMs
 
+- 🌐 Website: [charithareddy.site](https://charithareddy.site)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/charitha-reddy-mr)
 
 ---
